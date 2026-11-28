@@ -65,9 +65,7 @@ The objective of this project is to apply fundamental C programming concepts to 
 
 **S Kushal Kumar**
 
-## 📁 Project Structure
 
-```text
 Address-Book-Management-System/
 │
 ├── main.c
@@ -83,5 +81,7 @@ Address-Book-Management-System/
 ├── populate.h
 ├── contact.csv
 ├── README.md
-└── Makefile
-```
+├── Makefile
+│
+└── .gitignore
+
