@@ -65,4 +65,23 @@ The objective of this project is to apply fundamental C programming concepts to 
 
 **S Kushal Kumar**
 
-C Programmer | Embedded Systems Enthusiast
+## 📁 Project Structure
+
+```text
+Address-Book-Management-System/
+│
+├── main.c
+├── contact.c
+├── contact.h
+├── createcontact.c
+├── contactvalidation.c
+├── searchcontact.c
+├── file.c
+├── file.h
+├── listcontacts.c
+├── populate.c
+├── populate.h
+├── contact.csv
+├── README.md
+└── Makefile
+```
